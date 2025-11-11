@@ -1,0 +1,21 @@
+{
+	"name": "pnpm-installs-too-many-dependencies",
+	"private": true,
+	"sideEffects": false,
+	"type": "module",
+	"dependencies": {
+		"@convex-dev/better-auth": "^0.9.7",
+    "@convex-dev/react-query": "0.0.0-alpha.11",
+		"better-auth": "^1.3.34",
+		"convex": "^1.28.0"
+	},
+	"packageManager": "pnpm@10.20.0",
+	"engines": {
+		"node": "^22.20.0"
+	},
+  "pnpm": {
+    "patchedDependencies": {
+      "@convex-dev/react-query": "patches/@convex-dev__react-query.patch"
+    }
+  }
+}

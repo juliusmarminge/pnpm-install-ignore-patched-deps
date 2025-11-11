@@ -1,0 +1,16 @@
+diff --git a/package.json b/package.json
+index a5f4f0f4d5a954f7e0d1cfdbdcb3f4053601ff6d..25ec31a29db94ed16cfcab2ae47e788be1f31e73 100644
+--- a/package.json
++++ b/package.json
+@@ -73,11 +73,6 @@
+   "module": "./dist/esm/index.js",
+   "main": "./dist/commonjs/index.js",
+   "types": "./dist/commonjs/index.d.ts",
+-  "dependencies": {
+-    "@auth/core": "^0.37.0",
+-    "@convex-dev/auth": "^0.0.83",
+-    "convex-helpers": "^0.1.85"
+-  },
+   "overrides": {
+     "typescript": "~5.0.3"
+   }
